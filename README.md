@@ -1,10 +1,27 @@
-# OpenCode Chat RTL
+<p align="center">
+  <img src="./banner.png" width="100%" alt="OpenCode RTL — جهت خودکار متن فارسی و انگلیسی در چت">
+</p>
+
+<div align="center">
+
+**فارسی از راست، انگلیسی از چپ، کد همیشه از چپ**
+
+[![Download ZIP](https://img.shields.io/badge/Download-ZIP-26e5bd?style=for-the-badge&logo=github&logoColor=white)](https://github.com/IR0DayToday/OpenCode-rtl/archive/refs/heads/main.zip)
+[![Telegram](https://img.shields.io/badge/Telegram-LearnExploit-168bd2?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/LearnExploit)
+
+[نصب](#install) · [آزمایش](#demo) · [حذف](#remove) · [رفع اشکال](#help) · [حمایت مالی](#coffee)
+
+</div>
+
+## OpenCode Chat RTL
 
 افزونه‌ای برای نمایش متن فارسی و انگلیسی در چت **OpenCode Desktop**. جهت هر پاراگراف پاسخ را جداگانه تنظیم می‌کند و هنگام تولید پاسخ هم آن را به‌روز می‌کند. کدهای درون متن و بلوک‌های کد چپ‌به‌راست می‌مانند.
 
 افزونه در رابط کاربری اجرا می‌شود و به مدل خاصی وابسته نیست. برای تشخیص جهت، متن را روی دستگاه پردازش می‌کند و درخواست شبکه‌ای نمی‌فرستد.
 
-## نصب در ویندوز
+<a id="install"></a>
+
+## 📥 نصب در ویندوز
 
 این نسخه با OpenCode Desktop 2.4.6 روی ویندوز آزمایش شده است. برای اجرای اسکریپت نصب به [Node.js](https://nodejs.org/) نیاز دارید. نیازی به اجرای `npm install` نیست.
 
@@ -19,9 +36,12 @@ node manage.cjs install
 4. OpenCode Desktop را کاملاً ببندید و دوباره باز کنید. اگر در پس‌زمینه فعال است، از منوی آیکون کنار ساعت خارج شوید.
 5. در **Settings → Extensions → Plugins** بررسی کنید که **opencode-chat-rtl** فعال باشد.
 
-**پوشهٔ پروژه را پس از نصب جابه‌جا یا حذف نکنید.** اسکریپت مسیر کامل پوشهٔ `plugin` را در تنظیمات ثبت می‌کند. برای جابه‌جایی، ابتدا از مسیر فعلی حذف و سپس در مسیر جدید نصب کنید.
+> [!IMPORTANT]
+> **پوشهٔ پروژه را پس از نصب جابه‌جا یا حذف نکنید.** اسکریپت مسیر کامل پوشهٔ `plugin` را در تنظیمات ثبت می‌کند. برای جابه‌جایی، ابتدا از مسیر فعلی حذف و سپس در مسیر جدید نصب کنید.
 
-## بررسی عملکرد
+<a id="demo"></a>
+
+## 🧪 بررسی عملکرد
 
 یک چت جدید باز کنید و این درخواست را بفرستید.
 
@@ -29,7 +49,9 @@ node manage.cjs install
 
 در آزمایش با **DeepSeek V4.1 Flash 1214 Free** هر دو جملهٔ فارسی راست‌چین شدند و جملهٔ انگلیسی و کد پایتون چپ‌چین ماندند.
 
-## غیرفعال‌سازی و حذف
+<a id="remove"></a>
+
+## 🧹 غیرفعال‌سازی و حذف
 
 برای غیرفعال‌سازی موقت، کلید **opencode-chat-rtl** را در **Settings → Extensions → Plugins** خاموش کنید.
 
@@ -41,7 +63,9 @@ node manage.cjs remove
 
 OpenCode Desktop را دوباره راه‌اندازی کنید. پس از حذف ورودی افزونه از تنظیمات، می‌توانید پوشهٔ دانلودشده را پاک کنید.
 
-## تنظیمات و رفع اشکال
+<a id="help"></a>
+
+## 🔧 تنظیمات و رفع اشکال
 
 - مسیر پیش‌فرض تنظیمات در ویندوز `%USERPROFILE%\.config\opencode\opencode.json` است. اگر `XDG_CONFIG_HOME` تعریف شده باشد، اسکریپت از پوشهٔ `opencode` در آن مسیر استفاده می‌کند.
 - اسکریپت پیش از تغییر فایل موجود، یک نسخهٔ پشتیبان با پسوند `.bak` کنار آن می‌سازد. اگر مسیر افزونه از قبل ثبت شده باشد، اجرای دوبارهٔ نصب تغییری ایجاد نمی‌کند و ممکن است پیامی نمایش ندهد.
@@ -59,3 +83,39 @@ OpenCode Desktop را دوباره راه‌اندازی کنید. پس از ح�
 ## محدودیت‌ها
 
 جهت پاراگراف بر اساس تعداد حروف هر خط نوشتاری تخمین زده می‌شود. در متن‌های کوتاه یا پر از اصطلاحات انگلیسی، نتیجه ممکن است با انتظار شما فرق کند. برای پیام‌های چندخطی کاربر، مرورگر جهت هر خط را تعیین می‌کند. افزونه از رابط آزمایشی `gui-experimental` استفاده می‌کند و تغییرات رابط OpenCode در نسخه‌های بعدی ممکن است به به‌روزرسانی افزونه نیاز داشته باشد.
+
+---
+
+<a id="coffee"></a>
+
+## ☕ Buy Me a Coffee
+
+اگر این افزونه خواندن چت‌های دوزبانه را برایتان راحت‌تر کرده، می‌توانید از توسعهٔ آن حمایت کنید.
+
+> [!WARNING]
+> پیش از ارسال، شبکه و ارز را در کیف پول مبدأ و مقصد تطبیق دهید. در صورت تردید، ابتدا از طریق [کانال پروژه](https://t.me/LearnExploit) دربارهٔ ارزهای قابل‌دریافت بپرسید.
+
+### TRON · TRC-20
+
+```text
+TPLxbNQKomSUVuzHkWRjbMUuf35Ez391iP
+```
+
+### Tether USD (USDT) · TON
+
+```text
+UQC4E1AIS-glgbRmCs1JpbvY5ge6w6eoXVqPP_Z4kOAQYylZ
+```
+
+### BNB Smart Chain (BSC)
+
+```text
+0xe33C359A62bA90A2d44D824119ceC6a6C81ea320
+```
+
+---
+
+<p align="center">
+  Developer <strong>XP4</strong> &nbsp; · &nbsp; Team <strong>I0Day.Today Bax</strong><br>
+  <a href="https://t.me/LearnExploit">t.me/LearnExploit</a>
+</p>
